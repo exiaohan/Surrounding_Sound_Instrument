@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup rules for API 30 and lower. PCM recordings can reach 100 MiB
+     each and exceed the 25 MiB backup quota, so they stay device-local. -->
+<full-backup-content>
+    <exclude domain="file" path="recordings/" />
+</full-backup-content>

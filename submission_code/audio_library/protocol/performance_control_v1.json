@@ -1,0 +1,43 @@
+{
+  "schema": "s138k_performance_control_v1",
+  "wire": {
+    "prefix_hex": "F0 7D 46 43 01",
+    "layout": "prefix, command7, nonce28[4 little-endian 7-bit bytes], payload_count7, payload[payload_count], checksum7, F7",
+    "length_bytes": "13 + payload_count",
+    "checksum": "sum of bytes from 7D through checksum inclusive modulo 128 equals zero",
+    "nonce": "28-bit value; responses echo the request nonce",
+    "response_command": "request command | 0x40",
+    "response_payload": "status7 followed by the authoritative state for the requested control family",
+    "max_payload_bytes": 24,
+    "all_interior_bytes_are_7bit": true
+  },
+  "commands": {
+    "1": {"name": "SET_MASTER", "payload": ["volume_percent_0_100", "reverb_percent_0_100", "muted_0_1"], "response_state": ["volume_percent", "reverb_percent", "muted"]},
+    "2": {"name": "GET_MASTER", "payload": [], "response_state": ["volume_percent", "reverb_percent", "muted"]},
+    "3": {"name": "SET_KEYBOARD", "payload": ["mode", "target_channel_0_15", "bank_msb_0_127", "bank_lsb_0_127", "program_0_127", "kind", "prepared_nonce28_byte0", "prepared_nonce28_byte1", "prepared_nonce28_byte2", "prepared_nonce28_byte3", "prepared_catalog14_byte0", "prepared_catalog14_byte1"], "response_state": "same twelve keyboard fields"},
+    "4": {"name": "GET_KEYBOARD", "payload": [], "response_state": "same twelve keyboard fields"}
+  },
+  "status": {"0": "OK", "1": "INVALID_REQUEST", "2": "RESOURCE_NOT_READY", "3": "BUSY", "4": "UNSUPPORTED_HARDWARE"},
+  "keyboard_modes": {"0": "legacy DIN channel routing", "1": "standalone keyboard, route DIN channel messages to target; ignore DIN bank/program/SysEx patch replacement", "2": "song playback, suppress DIN performance input"},
+  "keyboard_kinds": {"0": "melodic PCM", "1": "FM factory voice", "2": "standard GM drum kit", "3": "legacy dedicated percussion"},
+  "keyboard_rules": [
+    "Only standalone performance is required. Stop the song before preparing keyboard mode.",
+    "Keyboard PCM plans preload the full pitch range, automatic velocity companions and piano PU/PD roots.",
+    "PCM/GM-kit keyboard configuration must bind to the READY prepare nonce and catalog; factory FM needs no PCM plan.",
+    "Clear old held notes and pedal ownership before committing a different keyboard mode or patch.",
+    "FM uses CH1/CH2, piano uses CH3, other melodic PCM uses CH4..CH15 and percussion uses CH16.",
+    "Repeated identical SET requests with the same nonce are acknowledged without retriggering patch load or clearing held notes again.",
+    "A reused nonce with a different payload is invalid. Invalid frames never mutate state."
+  ],
+  "master_rules": [
+    "Master volume is a shared hardware output gain. Preserve raw per-channel CC7/39 and independent CC11/CC2 state.",
+    "Volume maps percent to rounded Q1.15; mute applies zero output gain while retaining the unmuted percentage.",
+    "Master reverb is a shared effect send multiplier; preserve the song's relative CC91 send profile.",
+    "The gateway normalizes the source CC91 vector by a common factor so its maximum maps to 127; explicit zeros stay zero and missing values default to 40.",
+    "An all-explicit-zero send profile remains dry. Master 0 stops new excitation; an existing reverb tail may decay naturally.",
+    "Master percentage is not reset by song MIDI controller resets, seek, pause, program changes or switching to standalone keyboard.",
+    "Probe only the mapped scene ID register before accessing SCN2-specific registers; never probe an unmapped extension on SCN1."
+  ],
+  "scene_register_extension": {"base_hex": "60000800", "id_scn2_hex": "53434E32", "capabilities_hex": "000000FF", "master_q15_offset_hex": "08", "reverb_send_q15_offset_hex": "48", "active_reverb_send_q15_offset_hex": "4C", "q15_range": [0,32768]},
+  "initial_master": {"volume_percent": 100, "reverb_percent": 35, "muted": false}
+}

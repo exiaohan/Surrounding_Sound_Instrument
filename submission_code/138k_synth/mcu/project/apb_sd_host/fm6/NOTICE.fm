@@ -1,0 +1,7 @@
+The DX7 modulation and envelope tables/algorithms derive from MSFA in Dexed:
+https://github.com/asb2m10/dexed/tree/master/source/msfa
+Copyright 2012-2013 Google Inc.; Copyright 2017 Pascal Gauthier (envelope data).
+Licensed under the Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+Modifications: 44.1kHz table generation and time-multiplexed FPGA implementation.
+Exact retrieved source URLs and hashes: docs/reference/FM_MSFA/sources.json.

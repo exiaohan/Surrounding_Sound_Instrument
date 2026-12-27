@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5AT-60B" pn="GW5AT-LV60PG484AC1/I0">gw5at60b-002</Device>
+    <FileList>
+        <File path="src/hdmi_spectrum/dvi-tx/dvi_tx_clk_drv.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/dvi-tx/dvi_tx_tmds_enc.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/dvi-tx/dvi_tx_tmds_phy.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/dvi-tx/dvi_tx_top.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/fft/fft8192_compact.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/gowin_pll/gowin_pll.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/gowin_pll/pll_init.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/audio_level_meter.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/fft_engine.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/key_roll.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/key_state_cdc.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/pcm_cdc.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/piano_map_rom.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/piano_bar_rom.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/reset_sync.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/scope_buffers.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/spectrum_render.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/spectrum_peak_hold.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/spectrum_tables.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/spectrum_top.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/status_panel.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/video-misc/video_timing_ctrl.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet_hdmi_top.v" type="file.verilog" enable="1" />
+        <File path="src/fm6_60k.cst" type="file.cst" enable="1" />
+        <File path="src/fm6_60k.sdc" type="file.sdc" enable="1" />
+        <File path="src/ethernet/arp_reply.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/key_stream_guard.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac/tse_mac/eth_mac.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac/tse_mac/eth_mac_top.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac/tse_mac/triple_speed_mac_define.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac/tse_mac/triple_speed_mac_name.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac/tse_mac/triple_speed_mac_param.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac_tx_arbiter.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/mac_tx_frame.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/packet_counter.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/pcm_playout.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/pcm_udp_ingress.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/rtl8211f_control.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/stream_async_fifo.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/udp_payload_rx.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/udp_status_tx.v" type="file.verilog" enable="1" />
+        <File path="src/ethernet/rx_frame_queue.v" type="file.verilog" enable="1" />
+        <File path="src/ddr/ddr_request_bridge.v" type="file.verilog" enable="1" />
+        <File path="src/hdmi_spectrum/spectrum/lissajous_ddr_access.v" type="file.verilog" enable="1" />
+        <File path="src/ddr/ip/Gowin_DDR3_Show/Gowin_DDR3_Show.v" type="file.verilog" enable="1" />
+        <File path="src/ddr/ip/Gowin_DDR_PLL_Show/Gowin_DDR_PLL_Show.v" type="file.verilog" enable="1" />
+        <File path="src/ddr/ip/pll_mDRP_intf.v" type="file.verilog" enable="1" />
+    </FileList>
+</Project>

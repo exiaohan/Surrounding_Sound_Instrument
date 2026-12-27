@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project>
+  <Version>beta</Version>
+  <Device id="GW5AST-138C" package="PBGA484A" speed="1" partNumber="GW5AST-LV138PG484AC1/I0" />
+  <FileList>
+    <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/AHBDMA/data/ahb_dma.v" type="verilog" />
+    <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/AHBDMA/data/ahb_dma_top.v" type="verilog" />
+  </FileList>
+  <OptionList>
+    <Option type="disable_insert_pad" value="1" />
+    <Option type="include_path" value="D:/Keilall/Gowin/project/synth/fpga/src/ahb_dma" />
+    <Option type="include_path" value="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/AHBDMA/data" />
+    <Option type="top_module" value="Gowin_AHB_DMA" />
+    <Option type="output_file" value="D:/Keilall/Gowin/project/synth/fpga/src/ahb_dma/ahb_dma.v" />
+    <Option type="output_template" value="D:/Keilall/Gowin/project/synth/fpga/src/ahb_dma/ahb_dma_tmp.v" />
+    <Option type="verilog_language" value="sysv-2017" />
+    <Option type="enable_dsrm" value="0" />
+    <Option type="ram_style" value="block_ram" />
+  </OptionList>
+</Project>

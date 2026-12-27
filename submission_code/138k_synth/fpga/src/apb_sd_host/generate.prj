@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project>
+  <Version>beta</Version>
+  <Device id="GW5AST-138C" package="PBGA484A" speed="1" partNumber="GW5AST-LV138PG484AC1/I0" />
+  <FileList>
+    <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/APBSDHost/data/apb_sd_host_top.v" type="verilog" />
+    <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/APBSDHost/data/apb_sd_host.v" type="verilog" />
+  </FileList>
+  <OptionList>
+    <Option type="disable_insert_pad" value="1" />
+    <Option type="include_path" value="D:/Keilall/Gowin/project/synth/fpga/src/apb_sd_host" />
+    <Option type="include_path" value="D:/Keilall/Gowin/project/synth/fpga/src/apb_sd_host" />
+    <Option type="output_file" value="D:/Keilall/Gowin/project/synth/fpga/src/apb_sd_host/apb_sd_host.v" />
+    <Option type="output_template" value="D:/Keilall/Gowin/project/synth/fpga/src/apb_sd_host/apb_sd_host_tmp.v" />
+    <Option type="ram_balance" value="1" />
+    <Option type="ram_rw_check" value="1" />
+    <Option type="vcc" value="1.0" />
+    <Option type="vccx" value="3.3" />
+    <Option type="verilog_language" value="sysv-2017" />
+    <Option type="include_path" value="D:/Keilall/Gowin/project/synth/fpga/src/apb_sd_host" />
+    <Option type="include_path" value="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/GOWIN_EMPU_M1/data/debug" />
+    <Option type="include_path" value="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/APBSDHost/data" />
+  <Option type="ram_style" value="block_ram" /><Option type="enable_dsrm" value="0" /></OptionList>
+</Project>

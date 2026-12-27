@@ -1,0 +1,183 @@
+// Tang Mega NEO Dock 31004 schematic Rev1.4 (2025-03-31), PDF pages6,7,11,18.
+// GW5AT-LV60PG484AC1/I0 revision B. SOM OSC 50 MHz: V22/bank7, 3.3V.
+// Reset AA13 remains bank9, 1.5V. AB12 is a separately programmable MS5351 clock.
+// RGMII bank2 and PHY control bank8 use3.3V. PHY strap includes clock delay.
+IO_LOC "sys_clk" V22;
+IO_PORT "sys_clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "sys_rst_n" AA13;
+IO_PORT "sys_rst_n" IO_TYPE=LVCMOS15 PULL_MODE=UP BANK_VCCIO=1.5;
+IO_LOC "LED0" T18;
+IO_PORT "LED0" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+// Optional PMOD_LED module: LED1 lock qualified, LED2 pixel heartbeat,
+// LED3 system heartbeat. These are NOT the PHY's built-in link LEDs.
+IO_LOC "LED1" R18;
+IO_PORT "LED1" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "LED2" R17;
+IO_PORT "LED2" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "LED3" P16;
+IO_PORT "LED3" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "hpd_en" K13;
+IO_PORT "hpd_en" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=12 BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxc" G21;
+IO_PORT "rgmii_rxc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rx_ctl" G22;
+IO_PORT "rgmii_rx_ctl" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[0]" F18;
+IO_PORT "rgmii_rxd[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[1]" E18;
+IO_PORT "rgmii_rxd[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[2]" C22;
+IO_PORT "rgmii_rxd[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[3]" B22;
+IO_PORT "rgmii_rxd[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txc" F20;
+IO_PORT "rgmii_txc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_tx_ctl" F21;
+IO_PORT "rgmii_tx_ctl" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[0]" D21;
+IO_PORT "rgmii_txd[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[1]" E21;
+IO_PORT "rgmii_txd[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[2]" D22;
+IO_PORT "rgmii_txd[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[3]" E22;
+IO_PORT "rgmii_txd[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_rst_n" W20;
+IO_PORT "phy_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_LOC "phy_ref_clk" V19;
+IO_PORT "phy_ref_clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_mdc" V18;
+IO_PORT "phy_mdc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_mdio" U22;
+IO_PORT "phy_mdio" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_LOC "tmds_d_p_0[0]" J14,H14;
+IO_PORT "tmds_d_p_0[0]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_LOC "tmds_d_p_0[1]" J15,H15;
+IO_PORT "tmds_d_p_0[1]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_LOC "tmds_d_p_0[2]" K17,J17;
+IO_PORT "tmds_d_p_0[2]" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_LOC "tmds_clk_p_0" G15,G16;
+IO_PORT "tmds_clk_p_0" PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+
+// Match the physically verified 720p diagnostic and official 60K DVI PLL.
+INS_LOC "u_pll_video/PLL_inst" PLL_R[0];
+
+// Common async assertion/synchronous release on the reset-only clock.
+// Final Q drives OSER10 RESET directly; recovery/removal remain timed.
+// Keep the three final reset registers in the verified A slots.
+// Keep the three dedicated serializer reset registers close to their actual
+// IOR26/IOR22/IOR39 lanes. This shortens RESET routing; no timing check is cut.
+// The placement syntax follows Gowin SUG1018 section 2.3 (region INS_LOC).
+INS_LOC "u_dvi/gen_enc[0].dvi_tx_tmds_phy_inst/reset_reg_s0" R25C137[0][A];
+INS_LOC "u_dvi/gen_enc[1].dvi_tx_tmds_phy_inst/reset_reg_s0" R22C137[0][A];
+INS_LOC "u_dvi/gen_enc[2].dvi_tx_tmds_phy_inst/reset_reg_s0" R39C137[0][A];
+
+// DDR reference verified against Sipeed TangMega-60K cam_dvi (same PN).
+//====== DDR3 ====== 
+IO_LOC  "ddr_bank[2]"   M6;
+IO_PORT "ddr_bank[2]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_bank[1]"   P2;
+IO_PORT "ddr_bank[1]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_bank[0]"   P5;
+IO_PORT "ddr_bank[0]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+
+IO_LOC  "ddr_addr[14]"  D1;
+IO_PORT "ddr_addr[14]"  IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[13]"  K1;
+IO_PORT "ddr_addr[13]"  IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[12]"  K4;
+IO_PORT "ddr_addr[12]"  IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[11]"  H3;
+IO_PORT "ddr_addr[11]"  IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[10]"  L1;
+IO_PORT "ddr_addr[10]"  IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[9]"   H5;
+IO_PORT "ddr_addr[9]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[8]"   J5;
+IO_PORT "ddr_addr[8]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[7]"   J1;
+IO_PORT "ddr_addr[7]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[6]"   G3;
+IO_PORT "ddr_addr[6]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[5]"   H2;
+IO_PORT "ddr_addr[5]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[4]"   J2;
+IO_PORT "ddr_addr[4]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[3]"   J4;
+IO_PORT "ddr_addr[3]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[2]"   G2;
+IO_PORT "ddr_addr[2]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[1]"   K2;
+IO_PORT "ddr_addr[1]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_addr[0]"   M1;
+IO_PORT "ddr_addr[0]"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+
+IO_LOC  "ddr_odt"       M2;
+IO_PORT "ddr_odt"       IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_cke"       K6;
+IO_PORT "ddr_cke"       IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC  "ddr_we"        M5;
+IO_PORT "ddr_we"        IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_cas"       L4;
+IO_PORT "ddr_cas"       IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_ras"       L5;
+IO_PORT "ddr_ras"       IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_cs"        P4;
+IO_PORT "ddr_cs"        IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_reset_n"   L6;
+IO_PORT "ddr_reset_n"   IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_ck"        L3,K3;
+IO_PORT "ddr_ck"        IO_TYPE=SSTL15D_I PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dm[1]"     V7;
+IO_PORT "ddr_dm[1]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dm[0]"     AA4;
+IO_PORT "ddr_dm[0]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+
+IO_LOC  "ddr_dq[15]"    Y9;
+IO_PORT "ddr_dq[15]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[14]"    AB6;
+IO_PORT "ddr_dq[14]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[13]"    W9;
+IO_PORT "ddr_dq[13]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[12]"    AB8;
+IO_PORT "ddr_dq[12]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[11]"    Y7;
+IO_PORT "ddr_dq[11]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[10]"    AB7;
+IO_PORT "ddr_dq[10]"    IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[9]"     Y8;
+IO_PORT "ddr_dq[9]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[8]"     AA8;
+IO_PORT "ddr_dq[8]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[7]"     AB1;
+IO_PORT "ddr_dq[7]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[6]"     AB5;
+IO_PORT "ddr_dq[6]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[5]"     AB2;
+IO_PORT "ddr_dq[5]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[4]"     AA1;
+IO_PORT "ddr_dq[4]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[3]"     V4;
+IO_PORT "ddr_dq[3]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[2]"     AA5;
+IO_PORT "ddr_dq[2]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[1]"     AB3;
+IO_PORT "ddr_dq[1]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dq[0]"     Y4;
+IO_PORT "ddr_dq[0]"     IO_TYPE=SSTL15_I PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+
+IO_LOC  "ddr_dqs[1]"    V9,V8;
+IO_PORT "ddr_dqs[1]"    IO_TYPE=SSTL15D_I PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC  "ddr_dqs[0]"    Y3,AA3;
+IO_PORT "ddr_dqs[0]"    IO_TYPE=SSTL15D_I PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+
+INS_LOC "g_ddr.u_ddr3/gw3_top/u_ddr_phy_top/u_dll" DDRDLLM_BL;
+INS_LOC "g_ddr.u_ddr3/gw3_top/u_ddr_phy_top/fclkdiv" BOTTOMSIDE[3];
+SET_PARAM "g_ddr.u_ddr3/gw3_top/u_ddr_phy_top/u_dll" CLKIN_SEL=CLKIN5;
+
+
+
+INS_LOC "g_ddr.u_ddr_pll/PLLA_inst" PLL_B[1];
+// This 25 MHz output has exactly one OBUF load and no fabric clock consumers.
+// Keep scarce global clock trees for SYS/RX/video/DSP and the DDR user clock.
+CLOCK_LOC "phy_ref_clk_d" LOCAL_CLOCK;

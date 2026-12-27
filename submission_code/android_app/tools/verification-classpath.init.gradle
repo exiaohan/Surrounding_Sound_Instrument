@@ -1,0 +1,17 @@
+allprojects {
+    afterEvaluate { project ->
+        if (project.path == ':app') {
+            project.tasks.register('writeVerificationClasspath') {
+                doLast {
+                    def outputRoot = System.getenv('FPGA_APP_CANDIDATE_BUILD') ?: project.rootDir.absolutePath
+                    def output = new File(outputRoot, 'build/verification')
+                    output.mkdirs()
+                    def artifacts = project.configurations.debugCompileClasspath.resolvedConfiguration.resolvedArtifacts
+                    new File(output, 'artifacts.txt').text = artifacts.collect { it.file.absolutePath }.join('\n')
+                    def compileTask = project.tasks.getByName('compileDebugKotlin')
+                    new File(output, 'kotlin-outputs.txt').text = compileTask.outputs.files.files.collect { it.absolutePath }.join('\n')
+                }
+            }
+        }
+    }
+}

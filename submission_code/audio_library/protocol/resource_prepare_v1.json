@@ -1,0 +1,223 @@
+{
+  "protocol": "FP resource prepare v1",
+  "catalog_id": 1,
+  "token": 19088743,
+  "vectors": [
+    {
+      "kind": "request",
+      "command": 1,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 01 67 0a 0d 09 01 00 00 63 f7"
+    },
+    {
+      "kind": "request",
+      "command": 2,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 02 67 0a 0d 09 01 00 00 62 f7"
+    },
+    {
+      "kind": "response",
+      "state": 0,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 00 00 23 f7"
+    },
+    {
+      "kind": "response",
+      "state": 1,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 01 00 22 f7"
+    },
+    {
+      "kind": "response",
+      "state": 2,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 02 00 21 f7"
+    },
+    {
+      "kind": "response",
+      "state": 3,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 03 00 20 f7"
+    },
+    {
+      "kind": "response",
+      "state": 4,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 04 00 1f f7"
+    },
+    {
+      "kind": "response",
+      "state": 5,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 05 00 1e f7"
+    },
+    {
+      "kind": "response",
+      "state": 6,
+      "ids": [],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 06 00 1d f7"
+    },
+    {
+      "kind": "request",
+      "command": 1,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 01 67 0a 0d 09 01 00 01 00 00 62 f7"
+    },
+    {
+      "kind": "request",
+      "command": 2,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 02 67 0a 0d 09 01 00 01 00 00 61 f7"
+    },
+    {
+      "kind": "response",
+      "state": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 00 01 00 00 22 f7"
+    },
+    {
+      "kind": "response",
+      "state": 1,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 01 01 00 00 21 f7"
+    },
+    {
+      "kind": "response",
+      "state": 2,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 02 01 00 00 20 f7"
+    },
+    {
+      "kind": "response",
+      "state": 3,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 03 01 00 00 1f f7"
+    },
+    {
+      "kind": "response",
+      "state": 4,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 04 01 00 00 1e f7"
+    },
+    {
+      "kind": "response",
+      "state": 5,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 05 01 00 00 1d f7"
+    },
+    {
+      "kind": "response",
+      "state": 6,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 06 01 00 00 1c f7"
+    },
+    {
+      "kind": "request",
+      "command": 1,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 01 67 0a 0d 09 01 00 03 00 00 02 00 0c 00 52 f7"
+    },
+    {
+      "kind": "request",
+      "command": 2,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 02 67 0a 0d 09 01 00 03 00 00 02 00 0c 00 51 f7"
+    },
+    {
+      "kind": "response",
+      "state": 0,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 00 03 00 00 02 00 0c 00 12 f7"
+    },
+    {
+      "kind": "response",
+      "state": 1,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 01 03 00 00 02 00 0c 00 11 f7"
+    },
+    {
+      "kind": "response",
+      "state": 2,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 02 03 00 00 02 00 0c 00 10 f7"
+    },
+    {
+      "kind": "response",
+      "state": 3,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 03 03 00 00 02 00 0c 00 0f f7"
+    },
+    {
+      "kind": "response",
+      "state": 4,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 04 03 00 00 02 00 0c 00 0e f7"
+    },
+    {
+      "kind": "response",
+      "state": 5,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 05 03 00 00 02 00 0c 00 0d f7"
+    },
+    {
+      "kind": "response",
+      "state": 6,
+      "ids": [
+        0,
+        2,
+        12
+      ],
+      "hex": "f0 7d 46 50 01 41 67 0a 0d 09 01 00 06 03 00 00 02 00 0c 00 0c f7"
+    }
+  ]
+}

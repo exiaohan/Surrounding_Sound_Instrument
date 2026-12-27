@@ -1,0 +1,16 @@
+{
+  "regenerated": true,
+  "inputs": {
+    "fpga/src/itcm/itcm0": "9dfd5d4a99e9991cd4c0b6c173fed5a42059cf48e14cce73c836fdfcc558d407",
+    "fpga/src/itcm/itcm1": "8cace6224738d7388f6a50774f952b55191247be5994e56307130664b5e453c7",
+    "fpga/src/itcm/itcm2": "8a6c5bf7fa041c49c6f24e08520e910f9e41b9300feaa075465a89447e018a91",
+    "fpga/src/itcm/itcm3": "81aba456e697983753799bb8913e73e44cab411845fe00ca69ea350813e6f13e",
+    "fpga/src/gowin_empu_m1/cm1_option_defs.v": "2a8e346da2bee9d7282a6dd849809acc2a53b780de1f77505452e212383edc6f",
+    "fpga/src/gowin_empu_m1/ahb_option_defs.v": "b32b22c4eb56ea8c5fa1c06c35cf736cb45389dc11439e3453c76fc7d92bdcab",
+    "fpga/src/gowin_empu_m1/parameter.vh": "5ec8112cfc7e374a84b321fbff6dff3eaec1f8d460d8f31a6b00ecf97ba96920",
+    "fpga/src/gowin_empu_m1/triple_speed_mac_param.v": "be87673a23b6b707c6f623b486165fe8030b2ae52cb050bded1d6219e8fff9ed",
+    "fpga/src/gowin_empu_m1/triple_speed_mac_define.v": "b6f9b22aef868ae9060c6bb03f148ef6e82a522e60b2664b1fcf4a2033cb1564",
+    "fpga/src/gowin_empu_m1/DDR3_define.v": "e519b0eb73b29ba85cd867e451c2a38fbcbd7614f5e3c8a82516224a3dd458b9"
+  },
+  "netlist_sha256": "6eb683ab434d256a5cf7d628eace02bca43455e67d723d7f25246393ec609480"
+}

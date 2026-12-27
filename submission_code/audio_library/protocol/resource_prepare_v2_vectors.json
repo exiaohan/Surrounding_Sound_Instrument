@@ -1,0 +1,233 @@
+{
+  "protocol": "resource_prepare_v2",
+  "nonce": 19088743,
+  "catalog": 4,
+  "flags": 0,
+  "selected_sample_ids": [
+    0,
+    30
+  ],
+  "selected_crc32": "f505e0c3",
+  "vectors": [
+    {
+      "name": "begin",
+      "direction": "request",
+      "command": 1,
+      "sequence": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 01 67 0a 0d 09 04 00 00 00 00 02 00 43 41 17 28 0f 01 00 00 0a f7"
+    },
+    {
+      "name": "begin_state0",
+      "direction": "response",
+      "command": 1,
+      "sequence": 0,
+      "state": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 41 67 0a 0d 09 04 00 00 00 00 02 00 43 41 17 28 0f 01 00 00 00 4a f7"
+    },
+    {
+      "name": "keys",
+      "direction": "request",
+      "command": 2,
+      "sequence": 1,
+      "ids": [
+        0,
+        30
+      ],
+      "hex": "f0 7d 46 50 02 02 67 0a 0d 09 04 00 01 00 00 02 00 43 41 17 28 0f 02 00 00 1e 00 69 f7"
+    },
+    {
+      "name": "keys_state0",
+      "direction": "response",
+      "command": 2,
+      "sequence": 1,
+      "state": 0,
+      "ids": [
+        0,
+        30
+      ],
+      "hex": "f0 7d 46 50 02 42 67 0a 0d 09 04 00 01 00 00 02 00 43 41 17 28 0f 02 00 00 1e 00 00 29 f7"
+    },
+    {
+      "name": "commit",
+      "direction": "request",
+      "command": 3,
+      "sequence": 2,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 03 67 0a 0d 09 04 00 02 00 00 02 00 43 41 17 28 0f 01 00 00 06 f7"
+    },
+    {
+      "name": "commit_state1",
+      "direction": "response",
+      "command": 3,
+      "sequence": 2,
+      "state": 1,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 43 67 0a 0d 09 04 00 02 00 00 02 00 43 41 17 28 0f 01 00 00 01 45 f7"
+    },
+    {
+      "name": "commit_state0",
+      "direction": "response",
+      "command": 3,
+      "sequence": 2,
+      "state": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 43 67 0a 0d 09 04 00 02 00 00 02 00 43 41 17 28 0f 01 00 00 00 46 f7"
+    },
+    {
+      "name": "query",
+      "direction": "request",
+      "command": 4,
+      "sequence": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 04 67 0a 0d 09 04 00 00 00 00 02 00 43 41 17 28 0f 01 00 00 07 f7"
+    },
+    {
+      "name": "query_state0",
+      "direction": "response",
+      "command": 4,
+      "sequence": 0,
+      "state": 0,
+      "ids": [
+        0
+      ],
+      "hex": "f0 7d 46 50 02 44 67 0a 0d 09 04 00 00 00 00 02 00 43 41 17 28 0f 01 00 00 00 47 f7"
+    },
+    {
+      "name": "maximum_keys_payload_decode_only",
+      "direction": "request",
+      "command": 2,
+      "sequence": 1,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "hex": "f0 7d 46 50 02 02 67 0a 0d 09 04 00 01 00 00 60 00 4f 71 4c 5a 00 60 00 00 01 00 02 00 03 00 04 00 05 00 06 00 07 00 08 00 09 00 0a 00 0b 00 0c 00 0d 00 0e 00 0f 00 10 00 11 00 12 00 13 00 14 00 15 00 16 00 17 00 18 00 19 00 1a 00 1b 00 1c 00 1d 00 1e 00 1f 00 20 00 21 00 22 00 23 00 24 00 25 00 26 00 27 00 28 00 29 00 2a 00 2b 00 2c 00 2d 00 2e 00 2f 00 30 00 31 00 32 00 33 00 34 00 35 00 36 00 37 00 38 00 39 00 3a 00 3b 00 3c 00 3d 00 3e 00 3f 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48 00 49 00 4a 00 4b 00 4c 00 4d 00 4e 00 4f 00 50 00 51 00 52 00 53 00 54 00 55 00 56 00 57 00 58 00 59 00 5a 00 5b 00 5c 00 5d 00 5e 00 5f 00 67 f7"
+    },
+    {
+      "name": "bad_crc_high_byte",
+      "direction": "request",
+      "expected_decode_state": 5,
+      "hex": "f0 7d 46 50 02 02 67 0a 0d 09 04 00 01 00 00 02 00 43 41 17 28 10 02 00 00 1e 00 68 f7"
+    },
+    {
+      "name": "bad_version",
+      "direction": "request",
+      "expected_decode_state": 5,
+      "hex": "f0 7d 46 50 03 02 67 0a 0d 09 04 00 01 00 00 02 00 43 41 17 28 0f 02 00 00 1e 00 68 f7"
+    },
+    {
+      "name": "bad_count",
+      "direction": "request",
+      "expected_decode_state": 5,
+      "hex": "f0 7d 46 50 02 02 67 0a 0d 09 04 00 01 00 00 02 00 43 41 17 28 0f 61 00 00 1e 00 0a f7"
+    }
+  ]
+}

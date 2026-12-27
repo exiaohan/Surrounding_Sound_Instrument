@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project>
+  <Template>FPGA</Template>
+  <Version>5</Version>
+  <Device name="GW5AST-138C" pn="GW5AST-LV138PG484AC1/I0">gw5ast138c-007</Device>
+  <FileList>
+    <File path="src/apb_midi_uart.v" type="file.verilog" enable="1" />
+    <File path="src/stereo_width_processor.v" type="file.verilog" enable="1" />
+    <File path="src/apb_stereo_width.v" type="file.verilog" enable="1" />
+    <File path="src/tang_sd_fat32_top.v" type="file.verilog" enable="1" />
+    <File path="src/gowin_empu_m1/gowin_empu_m1.v" type="file.verilog" enable="1" />
+    <File path="src/apb_sd_host/apb_sd_host.v" type="file.verilog" enable="1" />
+    <File path="src/tang_sd_fat32.cst" type="file.cst" enable="1" />
+    <File path="src/tang_sd_fat32.sdc" type="file.sdc" enable="1" />
+    <File path="src/ddr_command_bridge.v" type="file.verilog" enable="1" />
+    <File path="src/apb_ddr_audio_bridge.v" type="file.verilog" enable="1" />
+    <File path="src/sd_rx_bulk_buffer.v" type="file.verilog" enable="1" />
+    <File path="src/ahb_dma/ahb_dma.v" type="file.verilog" enable="1" />
+    <File path="src/ddr3_memory_interface/ddr3_memory_interface.v" type="file.verilog" enable="1" />
+    <File path="src/ddr_pll/gowin_pll.v" type="file.verilog" enable="1" />
+    <File path="src/ddr_pll/gowin_pll_mod.v" type="file.verilog" enable="1" />
+    <File path="src/ddr_pll/pll_init.v" type="file.verilog" enable="1" />
+    <File path="src/apb_sd_arbiter.v" type="file.verilog" enable="1" />
+    <File path="src/crc32_word.vh" type="file.verilog" enable="1" />
+    <File path="src/ddr_request_arbiter.v" type="file.verilog" enable="1" />
+    <File path="src/apb_piano_mixer.v" type="file.verilog" enable="1" />
+    <File path="src/apb_piano_poly128.v" type="file.verilog" enable="1" />
+    <File path="src/orchestra_lpf_bank.v" type="file.verilog" enable="1" />
+    <File path="src/ddr_poly128_bridge.v" type="file.verilog" enable="1" />
+    <File path="src/apb_clock_bridge.v" type="file.verilog" enable="1" />
+    <File path="src/sd_rx_bulk_async.v" type="file.verilog" enable="1" />
+    <File path="src/apb_sd_fast_arbiter.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/ops_engine.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/egs_engine.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/dx7_op_kernel.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/dx7_algo_rom.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/dx7_rom_sync.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/egs_inc_rom.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/egs_static_rom.v" type="file.verilog" enable="1" />
+    <File path="src/fm6/apb_fm6_core.v" type="file.verilog" enable="1" />
+    <File path="src/audio_frame_tick.v" type="file.verilog" enable="1" />
+    <File path="src/apb_register_slice.v" type="file.verilog" enable="1" />
+  <File path="src/audio_pll_stage.v" type="file.verilog" enable="1" /><File path="src/audio_pll_clock.v" type="file.verilog" enable="1" />
+    <File path="src/net/apb_net_display.v" type="file.verilog" enable="1" />
+    <File path="src/net/arp_reply.v" type="file.verilog" enable="1" />
+    <File path="src/net/i2s_pcm_tap.v" type="file.verilog" enable="1" />
+    <File path="src/net/mac_tx_arbiter.v" type="file.verilog" enable="1" />
+    <File path="src/net/mac_tx_frame.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_clock.v" type="file.verilog" enable="1" />
+    <File path="src/net/gray_count_decode.v" type="file.verilog" enable="1" />
+    <File path="src/net/reset_delay_cells.v" type="file.verilog" enable="1" />
+    <File path="src/net/sd_local_reset.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_flags_sync.v" type="file.verilog" enable="1" />
+    <File path="src/net/phy_status_guard.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_display_top.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_key_mailbox.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_pll_stage.v" type="file.verilog" enable="1" />
+    <File path="src/net/net_status_cdc.v" type="file.verilog" enable="1" />
+    <File path="src/net/pcm1_packet_tx.v" type="file.verilog" enable="1" />
+    <File path="src/net/pcm_frame_buffer.v" type="file.verilog" enable="1" />
+    <File path="src/net/reset_sync.v" type="file.verilog" enable="1" />
+    <File path="src/net/rtl8211f_control.v" type="file.verilog" enable="1" />
+    <File path="src/net/stream_async_fifo.v" type="file.verilog" enable="1" />
+    <File path="src/net/mac/eth_mac.v" type="file.verilog" enable="1" />
+    <File path="src/net/mac/eth_mac_top.v" type="file.verilog" enable="1" />
+<File path="src/audio_frame_transport8.v" type="file.verilog" enable="1" /><File path="src/audio_scene_control.v" type="file.verilog" enable="1" /><File path="src/audio_source_join.v" type="file.verilog" enable="1" /><File path="src/audio_scene_pipeline.v" type="file.verilog" enable="1" /><File path="src/audio_scene_renderer.v" type="file.verilog" enable="1" /><File path="src/bass_management.v" type="file.verilog" enable="1" /><File path="src/audio_early_reflections.v" type="file.verilog" enable="1" /><File path="src/fdn_reverb.v" type="file.verilog" enable="1" /><File path="src/fm6/fm_scene_snapshot.v" type="file.verilog" enable="1" /><File path="src/fm6/hybrid_audio_scene.v" type="file.verilog" enable="1" /><File path="src/fm6/dx7_frequency.v" type="file.verilog" enable="1" /><File path="src/fm6/dx7_lfo.v" type="file.verilog" enable="1" /><File path="src/fm6/dx7_pitch_envelope.v" type="file.verilog" enable="1" /><File path="src/fm6/dx7_pitch_envelope_pipeline.v" type="file.verilog" enable="1" /><File path="src/fm6/egs_static_rom_sync.v" type="file.verilog" enable="1" /></FileList>
+</Project>

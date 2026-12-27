@@ -1,0 +1,267 @@
+//Copyright (C)2014-2026 Gowin Semiconductor Corporation.
+//All rights reserved. 
+//File Title: Physical Constraints file
+//Tool Version: V1.9.12.04 (64-bit)
+//Part Number: GW5AST-LV138PG484AC1/I0
+//Device: GW5AST-138
+//Device Version: C
+//Created Time: Wed 10 14 13:28:46 2026
+
+IO_LOC "JTAG_9" C19;
+IO_PORT "JTAG_9" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "JTAG_7" C18;
+IO_PORT "JTAG_7" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ddr_bank[2]" M6;
+IO_PORT "ddr_bank[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[1]" P2;
+IO_PORT "ddr_bank[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[0]" P5;
+IO_PORT "ddr_bank[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[14]" D1;
+IO_PORT "ddr_addr[14]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[13]" K1;
+IO_PORT "ddr_addr[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[12]" K4;
+IO_PORT "ddr_addr[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[11]" H3;
+IO_PORT "ddr_addr[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[10]" L1;
+IO_PORT "ddr_addr[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[9]" H5;
+IO_PORT "ddr_addr[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[8]" J5;
+IO_PORT "ddr_addr[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[7]" J1;
+IO_PORT "ddr_addr[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[6]" G3;
+IO_PORT "ddr_addr[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[5]" H2;
+IO_PORT "ddr_addr[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[4]" J2;
+IO_PORT "ddr_addr[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[3]" J4;
+IO_PORT "ddr_addr[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[2]" G2;
+IO_PORT "ddr_addr[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[1]" K2;
+IO_PORT "ddr_addr[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[0]" M1;
+IO_PORT "ddr_addr[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_odt" M2;
+IO_PORT "ddr_odt" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cke" K6;
+IO_PORT "ddr_cke" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_we" M5;
+IO_PORT "ddr_we" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cas" L4;
+IO_PORT "ddr_cas" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_ras" L5;
+IO_PORT "ddr_ras" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_cs" P4;
+IO_PORT "ddr_cs" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_reset_n" L6;
+IO_PORT "ddr_reset_n" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_ck" L3,K3;
+IO_PORT "ddr_ck" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[3]" W1;
+IO_PORT "ddr_dm[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[2]" T6;
+IO_PORT "ddr_dm[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[1]" V7;
+IO_PORT "ddr_dm[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[0]" AA4;
+IO_PORT "ddr_dm[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[31]" Y2;
+IO_PORT "ddr_dq[31]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[30]" U1;
+IO_PORT "ddr_dq[30]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[29]" V2;
+IO_PORT "ddr_dq[29]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[28]" U2;
+IO_PORT "ddr_dq[28]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[27]" U3;
+IO_PORT "ddr_dq[27]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[26]" T1;
+IO_PORT "ddr_dq[26]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[25]" Y1;
+IO_PORT "ddr_dq[25]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[24]" W2;
+IO_PORT "ddr_dq[24]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[23]" T5;
+IO_PORT "ddr_dq[23]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[22]" V5;
+IO_PORT "ddr_dq[22]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[21]" T4;
+IO_PORT "ddr_dq[21]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[20]" Y6;
+IO_PORT "ddr_dq[20]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[19]" R4;
+IO_PORT "ddr_dq[19]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[18]" U6;
+IO_PORT "ddr_dq[18]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[17]" R6;
+IO_PORT "ddr_dq[17]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[16]" U5;
+IO_PORT "ddr_dq[16]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[15]" Y9;
+IO_PORT "ddr_dq[15]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[14]" AB6;
+IO_PORT "ddr_dq[14]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[13]" W9;
+IO_PORT "ddr_dq[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[12]" AB8;
+IO_PORT "ddr_dq[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[11]" Y7;
+IO_PORT "ddr_dq[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[10]" AB7;
+IO_PORT "ddr_dq[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[9]" Y8;
+IO_PORT "ddr_dq[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[8]" AA8;
+IO_PORT "ddr_dq[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[7]" AB1;
+IO_PORT "ddr_dq[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[6]" AB5;
+IO_PORT "ddr_dq[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[5]" AB2;
+IO_PORT "ddr_dq[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[4]" AA1;
+IO_PORT "ddr_dq[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[3]" V4;
+IO_PORT "ddr_dq[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[2]" AA5;
+IO_PORT "ddr_dq[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[1]" AB3;
+IO_PORT "ddr_dq[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[0]" Y4;
+IO_PORT "ddr_dq[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[3]" R3,R2;
+IO_PORT "ddr_dqs[3]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[2]" W6,W5;
+IO_PORT "ddr_dqs[2]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[1]" V9,V8;
+IO_PORT "ddr_dqs[1]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[0]" Y3,AA3;
+IO_PORT "ddr_dqs[0]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "PA_EN" AB16;
+IO_PORT "PA_EN" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_CHIP_EN" A21;
+IO_PORT "ES_CHIP_EN" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_SD3" B21;
+IO_PORT "ES_SD3" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+// Dock J13 pin21 = SDRAM0_A9 = BANK2 C17: copy of ES_SD3 (DAC I2S data, slots 6/7).
+IO_LOC "J13_21_ES_SD3" C17;
+IO_PORT "J13_21_ES_SD3" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_WS" B13;
+IO_PORT "ES_WS" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_BCK" C15;
+IO_PORT "ES_BCK" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_MCLK" E14;
+IO_PORT "ES_MCLK" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_CLK" V15;
+IO_PORT "SD_CLK" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "UART0TXD" U15;
+IO_PORT "UART0TXD" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_DATA[3]" W15;
+IO_PORT "SD_DATA[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_DATA[2]" W14;
+IO_PORT "SD_DATA[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_DATA[1]" AB15;
+IO_PORT "SD_DATA[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_DATA[0]" AA15;
+IO_PORT "SD_DATA[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "SD_CMD" Y16;
+IO_PORT "SD_CMD" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "hwRstn" AA13;
+IO_PORT "hwRstn" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_LOC "HCLK" V22;
+IO_PORT "HCLK" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "MIDI_DIN_RX" C14;
+IO_PORT "MIDI_DIN_RX" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_LOC "UART0RXD" V14;
+IO_PORT "UART0RXD" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "ES_SDA" B17;
+IO_PORT "ES_SDA" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "ES_SCL" B18;
+IO_PORT "ES_SCL" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8 BANK_VCCIO=3.3;
+INS_LOC "u_ddr3/gw3_top/u_ddr_phy_top/u_dll" DDRDLLM_BL;
+INS_LOC "u_ddr_pll/u_pll/PLL_inst" PLL_L[0];
+CLOCK_LOC "HCLK_d" BUFG = CLK;
+INS_LOC "u_ddr3/gw3_top/u_ddr_phy_top/fclkdiv" LEFTSIDE[4];
+
+// Main138K Dock31005 RTL8211F,100M full duplex display link.
+IO_LOC "rgmii_rxc" G21;
+IO_PORT "rgmii_rxc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rx_ctl" G22;
+IO_PORT "rgmii_rx_ctl" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[0]" F18;
+IO_PORT "rgmii_rxd[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[1]" E18;
+IO_PORT "rgmii_rxd[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[2]" C22;
+IO_PORT "rgmii_rxd[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_rxd[3]" B22;
+IO_PORT "rgmii_rxd[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txc" F20;
+IO_PORT "rgmii_txc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_tx_ctl" F21;
+IO_PORT "rgmii_tx_ctl" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[0]" D21;
+IO_PORT "rgmii_txd[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[1]" E21;
+IO_PORT "rgmii_txd[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[2]" D22;
+IO_PORT "rgmii_txd[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rgmii_txd[3]" E22;
+IO_PORT "rgmii_txd[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_rst_n" W20;
+IO_PORT "phy_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_LOC "phy_ref_clk" V19;
+IO_PORT "phy_ref_clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_mdc" V18;
+IO_PORT "phy_mdc" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "phy_mdio" U22;
+IO_PORT "phy_mdio" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+// Keep DAC SD3 near its left-edge output pad after adding the passive tap.
+GROUP "net_audio_sd3_pad" = {"u_audio/es_sd_3_s0"};
+GRP_LOC "net_audio_sd3_pad" R[38:48]C[130:140];
+
+// Reduce native HCLK reset recovery route length to the DDR user domain.
+
+// Keep the bit15 read-data LUT away from its capture to preserve the
+// existing0.25ns FIFO-to-APB hold budget;no functional RTL delay is added.
+
+// Four synchronized ES9081 inputs; channel map is firmware capability M1I8.
+IO_LOC "ES_SD0" A14;
+IO_PORT "ES_SD0" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+IO_LOC "ES_SD1" B16;
+IO_PORT "ES_SD1" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+IO_LOC "ES_SD2" A16;
+IO_PORT "ES_SD2" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+// Verified C15-adjacent region; preserve all I2S pins and timing limits.
+GROUP "audio_bclk_pad" = {"u_audio/es_bck_s2"};
+GRP_LOC "audio_bclk_pad" R[7:11]C[176:183];
+// ESP32-S3 on PMOD1/J8, ribbon pin numbers match ESP H2 exactly.
+// J8-5 IO6=AA19 DATA; J8-7 IO4=AA20 LRCK; J8-9 IO2=AB21 BCLK.
+// J8-6 IO7=AB20 -> ESP IO18/RX; J8-8 IO5=AA21 <- ESP IO17/TX.
+IO_LOC "PMOD1_BCLK" AB21;
+IO_PORT "PMOD1_BCLK" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "PMOD1_LRCK" AA20;
+IO_PORT "PMOD1_LRCK" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "PMOD1_DATA" AA19;
+IO_PORT "PMOD1_DATA" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "PMOD1_MIDI_TX" AB20;
+IO_PORT "PMOD1_MIDI_TX" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "PMOD1_MIDI_RX" AA21;
+IO_PORT "PMOD1_MIDI_RX" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+
+// Scoped SD read-port hold repair; no broad controller region.
+GROUP "sd_fifo_shadow" = {"u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_0_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_10_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_11_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_12_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_13_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_14_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_15_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_16_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_17_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_18_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_19_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_1_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_20_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_21_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_22_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_23_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_24_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_25_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_26_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_27_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_28_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_29_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_2_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_30_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_31_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_3_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_4_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_5_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_6_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_7_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_8_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_4269_DIAREG_G_9_s" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/u0/mem_s2" "u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray0/full_s0"};
+GRP_LOC "sd_fifo_shadow" R[75:80]C[20:25];
+GROUP "sd_apb_read_capture" = {"u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_0_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_10_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_11_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_12_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_13_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_14_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_15_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_16_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_17_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_18_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_19_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_1_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_20_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_21_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_22_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_23_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_24_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_25_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_26_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_27_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_28_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_29_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_2_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_30_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_31_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_3_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_4_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_5_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_6_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_7_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_8_s0" "u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/apb_prdata_9_s0"};
+GRP_LOC "sd_apb_read_capture" DSP_R55[36],DSP_R55[37],R[56:60]C[115:120];
+GROUP "sd_tx_empty_launch" = {"u_APB_SD_Host_Top/u_apb_sd_host/sd_fifo_filler0/generic_fifo_dc_gray1/empty_s0"};
+GRP_LOC "sd_tx_empty_launch" BSRAM_R64[11],BSRAM_R64[12][A],R[60:63]C[55:60],R65C[55:60];
+GROUP "sd_read15_hold_mux" = {"u_APB_SD_Host_Top/u_apb_sd_host/sd_controller_apb0/n392_s14"};
+GRP_LOC "sd_read15_hold_mux" R[69:72]C[127:130];

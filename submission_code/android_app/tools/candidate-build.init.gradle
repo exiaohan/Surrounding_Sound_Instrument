@@ -1,0 +1,7 @@
+def candidateRoot = System.getenv('FPGA_APP_CANDIDATE_BUILD')
+if (candidateRoot) {
+    gradle.beforeProject { project ->
+        def projectPart = project.path == ':' ? 'root' : project.path.substring(1).replace(':', '/')
+        project.buildDir = new File(candidateRoot, "gradle-build/${projectPart}")
+    }
+}
